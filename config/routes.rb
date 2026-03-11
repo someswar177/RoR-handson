@@ -1,4 +1,5 @@
 Rails.application.routes.draw do
+  resources :friends
   root "home#index"
   get "home", to: "home#index"
   get "home/about", to: "home#about", as: :about
